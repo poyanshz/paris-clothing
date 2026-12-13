@@ -1,0 +1,38 @@
+{
+  "name": "پوشاک پاریس",
+  "title": "پوشاک مردانه",
+  "tagline": "",
+  "avatar": "assets/logo.png",
+  "logoInitial": "P",
+  "accent": "#ffffff",
+  "accent2": "#d4d4d4",
+  "status": {
+    "text": "پذیرای شما هستیم",
+    "available": true
+  },
+  "about": "پوشاک پاریس در صدرا، مجموعه‌ای از کت و شلوار، پیراهن، شلوار، کاپشن و پالتو و اکسسوری مردانه را با انتخاب‌های به‌روز و مشاوره سلیقه ارائه می‌کند.",
+  "phone": "+989363141024",
+  "whatsapp": "+989363141024",
+  "email": "",
+  "location": "صدرا، مجتمع تجاری تفریحی پارمیدا، طبقه دوم، ورودی اصلی",
+  "website": "",
+  "orderUrl": "https://mydukaan.io/paris-clothing",
+  "services": [
+    "کت و شلوار و ست مجلسی",
+    "پیراهن و تیشرت مردانه",
+    "شلوار جین و پارچه‌ای",
+    "کاپشن و پالتو",
+    "اکسسوری مردانه (کمربند، کراوات، کیف)"
+  ],
+  "socials": [
+    { "type": "instagram", "label": "اینستاگرام", "url": "" },
+    { "type": "telegram", "label": "تلگرام", "url": "" },
+    { "type": "whatsapp", "label": "واتساپ", "url": "https://wa.me/989363141024" },
+    { "type": "bale", "label": "بله", "url": "", "icon": "assets/social/bale.png" },
+    { "type": "rubika", "label": "روبیکا", "url": "", "icon": "assets/social/rubika.png" },
+    { "type": "eitaa", "label": "ایتا", "url": "", "icon": "assets/social/eitaa.png" }
+  ],
+  "siteUrl": "https://poyanshz.github.io/paris-clothing/",
+  "footerNote": "برای مشاوره خرید یا هماهنگی حضوری، تماس بگیرید یا در واتساپ پیام دهید.",
+  "iconBackground": "#050505"
+}
