@@ -1,5 +1,5 @@
 /* Offline support for the digital contact card. */
-const VERSION = "paris-v3";
+const VERSION = "paris-v4";
 const CACHE = `card-${VERSION}`;
 const CORE = [
   "./",
